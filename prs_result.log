@@ -1,0 +1,29 @@
+PLINK v2.0.0-a.7LM AVX2 Intel (9 Aug 2025)
+Options in effect:
+  --out prs_result
+  --score prs_result_scoring.txt no-mean-imputation
+  --vcf prs_result_fixed.vcf
+
+Hostname: wszzcdsg
+Working directory: /mnt/c/Users/13702/Desktop/PGS000768
+Start time: Sat Aug 16 17:09:18 2025
+
+Random number seed: 1755335358
+15634 MiB RAM detected, ~14563 available; reserving 7817 MiB for main
+workspace.
+Using up to 16 threads (change this with --threads).
+--vcf: 20 variants scanned.
+--vcf: prs_result-temporary.pgen + prs_result-temporary.pvar.zst +
+prs_result-temporary.psam written.
+1 sample (0 females, 0 males, 1 ambiguous; 1 founder) loaded from
+prs_result-temporary.psam.
+20 variants loaded from prs_result-temporary.pvar.zst.
+Note: No phenotype data present.
+Warning: --score: 65 entries in prs_result_scoring.txt were skipped due to
+missing variant IDs.
+(Add the 'list-variants' modifier to see which variants were actually used for
+scoring.)
+--score: 3 variants processed.
+--score: Results written to prs_result.sscore .
+
+End time: Sat Aug 16 17:09:18 2025
